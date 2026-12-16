@@ -10,8 +10,8 @@
 
 ```bash
 git lfs install
-GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/liiuyan/ICME-Accident-Detection-Ungated.git
-cd ICME-Accident-Detection-Ungated
+GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/liiuyan/ICME-Road-Accident-Detection.git
+cd ICME-Road-Accident-Detection
 git lfs pull
 ```
 
