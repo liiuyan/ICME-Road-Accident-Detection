@@ -1,0 +1,19 @@
+{
+  "python": "3.12.3",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "ultralytics": "8.4.22",
+  "numpy": "2.5.4",
+  "official_source_sha256": {
+    "cfg/default.yaml": "3ef9fcf96280ba18b761a6165f7d77e14630b6759d5b32b28cd9d31025734dca",
+    "engine/trainer.py": "18125ba895b64961cf0f7db29214aca27392176e65d72a9166fa818f00a1033a",
+    "cfg/models/11/yolo11.yaml": "43d8a7c86acc77282ddf4966d6526e091e5b064c140ed4a6e4c0b68ecbc3784c",
+    "assets/bus.jpg": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+    "assets/zidane.jpg": "16d73869e3267a7d4ed00de8e860833bd1657c1b252e94c0c348277adc7b6edb"
+  },
+  "ultralytics_wheel": {
+    "source": "https://pypi.org/project/ultralytics/8.4.22/#files",
+    "filename": "ultralytics-8.4.22-py3-none-any.whl",
+    "sha256": "10babe59ee978dda404084ab36097890a50f8e0c85c0b714c44849f831a618b5"
+  }
+}

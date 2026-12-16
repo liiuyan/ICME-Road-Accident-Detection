@@ -1,0 +1,19 @@
+{
+  "seed": 1,
+  "name": "checkpoint0054",
+  "epoch": 55,
+  "threshold": 0.2639814019203186,
+  "threshold_hex": "0x1.0e51240000000p-2",
+  "checkpoint_sha256": "38c7f91194cea891329dc997766f0dd33995424d7b93da9b7735e7f573148e29",
+  "ema_tensor_sha256": "27873668415a0a65f2a4afd9a5b703a37b86f7ef702ba8139e1dc5bf9ac147ee",
+  "metrics": {
+    "n": 636,
+    "tp": 211,
+    "fp": 19,
+    "fn": 1,
+    "tn": 405,
+    "precision": 0.9173913043478261,
+    "recall": 0.9952830188679245,
+    "f1": 0.9547511312217195
+  }
+}

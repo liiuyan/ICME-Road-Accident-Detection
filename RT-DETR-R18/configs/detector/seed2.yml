@@ -1,0 +1,28 @@
+__include__: ['rtdetr/rtdetr_r18vd_6x_coco.yml']
+num_classes: 1
+remap_mscoco_category: False
+PResNet:
+  pretrained: False
+train_dataloader:
+  batch_size: 16
+  dataset:
+    img_folder: difficult_v2
+    ann_file: rtdetr_r18/train.coco.json
+val_dataloader:
+  batch_size: 8
+  dataset:
+    img_folder: difficult_v2
+    ann_file: rtdetr_r18/val.coco.json
+optimizer:
+  lr: 0.00010000
+  params:
+    - {params: '^(?=.*backbone)(?=.*norm).*$', lr: 0.00001000, weight_decay: 0.}
+    - {params: '^(?=.*backbone)(?!.*norm).*$', lr: 0.00001000}
+    - {params: '^(?=.*(?:encoder|decoder))(?=.*(?:norm|bias)).*$', weight_decay: 0.}
+ema:
+  decay: 0.9999
+  warmups: 2000
+use_amp: True
+log_step: 10
+epoches: 72
+output_dir: outputs

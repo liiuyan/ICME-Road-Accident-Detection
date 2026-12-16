@@ -1,0 +1,29 @@
+{
+  "round": "R1",
+  "arm": "G3",
+  "model": "EfficientDet-D2",
+  "input_dim": 224,
+  "batch": 64,
+  "microbatch": 64,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "amsgrad": false,
+  "foreach": false,
+  "fused": false,
+  "amp": false,
+  "eval_batch": 1,
+  "dropout": 0.2,
+  "detector_seed": 1,
+  "head_seed": 1,
+  "epochs": 100,
+  "max_updates": 4700,
+  "tau0": 0.1354071944952011,
+  "tau0_hex": "0x1.15505e0000000p-3",
+  "detector_sha256": "ba956bb5cc1cf351491c28e89e4ab4e80aa215d578ed7892ee377c04c39550c5",
+  "source_identity_sha256": "980f2b376fc7ea7416c7a06e3b9afc03953f8fb45ae9428d8acdd3992df2b65f"
+}

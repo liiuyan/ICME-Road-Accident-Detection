@@ -1,0 +1,4 @@
+seed,fp_limit,min_fn,actual_fp,tau0_hex,Ours_FN,gap
+0,14,118,14,0x1.3ccbc00000000p-4,99,19
+1,7,164,7,0x1.fc1b1c0000000p-4,117,47
+2,24,106,22,0x1.09f8e80000000p-4,72,34

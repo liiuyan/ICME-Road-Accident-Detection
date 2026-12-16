@@ -1,0 +1,16 @@
+__include__:
+- ../../detector/vendor/configs/ecdet/ecdet_s.yml
+num_classes: 1
+remap_mscoco_category: false
+train_dataloader:
+  dataset:
+    img_folder: difficult_v2/images/train
+    ann_file: ecdet/instances_train.json
+val_dataloader:
+  dataset:
+    img_folder: difficult_v2/images/val
+    ann_file: ecdet/instances_val.json
+seed: 1
+output_dir: runs
+ViTAdapter:
+  weights_path: checkpoints/initial/ecvitt.pth

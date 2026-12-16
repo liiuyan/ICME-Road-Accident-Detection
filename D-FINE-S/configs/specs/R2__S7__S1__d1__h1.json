@@ -1,0 +1,33 @@
+{
+  "id": "R2/S7/S1/d1/h1",
+  "stage": "train",
+  "conditional": false,
+  "round": "R2",
+  "arm": "S7",
+  "candidate": "S1",
+  "detector_seed": 1,
+  "head_seed": 1,
+  "lr": 0.003,
+  "optimization": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "amsgrad": false,
+    "foreach": false,
+    "maximize": false,
+    "optimizer": "Adam",
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "scheduler": "constant"
+  },
+  "epochs": 100,
+  "batch": 256,
+  "microbatch": 256,
+  "max_updates": 1200,
+  "updates_kind": "opportunities_skip_all_empty",
+  "reuse_allowed": false,
+  "task_id": "R2/S7/S1/d1/h1",
+  "model": "D-FINE-S"
+}

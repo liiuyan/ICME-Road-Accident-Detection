@@ -1,0 +1,40 @@
+{
+  "id": "R2/P1-I/S1/d2/h2",
+  "stage": "train",
+  "conditional": false,
+  "round": "R2",
+  "arm": "P1-I",
+  "candidate": "S1",
+  "detector_seed": 2,
+  "head_seed": 2,
+  "lr": 0.1,
+  "optimization": {
+    "optimizer": "SGD",
+    "lr": 0.1,
+    "weight_decay": 0.0001,
+    "momentum": 0.9,
+    "dampening": 0.0,
+    "nesterov": false,
+    "foreach": false,
+    "maximize": false,
+    "scheduler": "linear_multistep",
+    "warmup_epochs": 7,
+    "warmup_start_ratio": 0.0,
+    "milestones": [
+      17,
+      34,
+      50,
+      67,
+      84
+    ],
+    "gamma": 0.1
+  },
+  "epochs": 100,
+  "batch": 64,
+  "microbatch": 8,
+  "max_updates": 4700,
+  "updates_kind": "exact",
+  "reuse_allowed": false,
+  "task_id": "R2/P1-I/S1/d2/h2",
+  "model": "RT-DETR-R18"
+}

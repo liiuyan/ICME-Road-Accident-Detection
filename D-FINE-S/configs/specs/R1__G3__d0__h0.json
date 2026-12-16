@@ -1,0 +1,17 @@
+{
+  "id": "R1/G3/d0/h0",
+  "stage": "train",
+  "conditional": false,
+  "round": "R1",
+  "arm": "G3",
+  "detector_seed": 0,
+  "head_seed": 0,
+  "epochs": 100,
+  "lr": 0.0003,
+  "batch": 64,
+  "microbatch": 64,
+  "max_updates": 4700,
+  "reuse_allowed": false,
+  "task_id": "R1/G3/d0/h0",
+  "model": "D-FINE-S"
+}

@@ -1,0 +1,29 @@
+{
+  "model": "DEIM-D-FINE-S",
+  "run_id": "20261123T160408Z",
+  "round": "R1",
+  "arm": "G3",
+  "detector_seed": 1,
+  "head_seed": 1,
+  "input_dim": 512,
+  "parameters": 66050,
+  "epochs": 100,
+  "batch": 64,
+  "microbatch": 64,
+  "lr": 0.0003,
+  "max_updates": 4700,
+  "validation_batch": 1,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "amsgrad": false,
+  "foreach": false,
+  "fused": false,
+  "amp": false,
+  "cublas_workspace_config": ":4096:8",
+  "entry_sha256": "dc88e44ca576b2910c16b022150e3c9b1b70a9601600606b13c6799af08e403a"
+}

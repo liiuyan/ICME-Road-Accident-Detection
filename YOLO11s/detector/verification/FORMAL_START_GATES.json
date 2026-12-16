@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "version": "v1.2",
+  "time": "2026-10-11T07:16:48.381395+00:00",
+  "scope": "ENGINEERING_START_PERMISSION_ONLY",
+  "approved_proposal_sha256": "de66ef667ae76289690333d2d1b33e961b655928c286615d21a761a70768415e",
+  "output_contract_sha256": "0a02b20037c6ad4c41f4f12b090c47b38af18c4a919d0db3f1677c54b5671cd6",
+  "source_sha256": {
+    "acceptance.py": "9621fa42a2ecc34fc91b43942d881b06cf0875aa4483c8842ee3fb8f19996bc6",
+    "archive.py": "8d7cee26bb25502cb2fcef11e007e4a23779c0b25b999c73e68334354b214c3f",
+    "assets/summary_reader_reference.py": "0edc4cfb80c77ed1895951811e4ad0828f3efb599ce60f0c98e2582b5fccfd48",
+    "common.py": "2d50caeda4dd5c9bddf1971d160df04203ffe60a8f128fdc7a3ec4ae7f144a26",
+    "context_or/__init__.py": "4c0ef09558748596edbf2e98e609e4575a7bd0695135af58ee84041a58b52c21",
+    "context_or/__main__.py": "11cf323249f4ba4e79c9fb7660c0979fc91a3822bc5362286376b69808b41195",
+    "context_or/adapters/__init__.py": "2dcf95beee9d9c34852987333adc45580cf03ae01ac9fbb7d04c8ede3d3fe9c9",
+    "context_or/adapters/demo.py": "803a22da49037c89a74eb50d84b43b6f15215f0f533256ae6350f14e7ad98c0d",
+    "context_or/adapters/torchvision.py": "b47792f2dd62f3d991b29c8d79621ad6e869f8aca5295e4707bf9b594c6e7124",
+    "context_or/adapters/ultralytics.py": "2264678a7d02b49e55d99de3a15b9c7e24861ef01fceaa3287d5273cdab1a38e",
+    "context_or/cli.py": "49a29575039013e700e83d78fe46a70e90cc59b60183549881c3487f32949192",
+    "context_or/contracts.py": "34e291cec73e660633193bf505d0d3b3c5f96486f7a2ddcfb8bd5a53b77a989e",
+    "context_or/features.py": "3042e442652fa7a2525308c0c7d222c25191642ed4669803b8624b287b14871f",
+    "context_or/io.py": "0b8759c3c23d71a914487e91f5d75d624c9cdd441c036fa0b7069bf96531706e",
+    "context_or/metrics.py": "f603f99075cd3d12173c3c86ddc0ce9cee0c50e2c75cbe1064fd78606b8d1fbf",
+    "context_or/model.py": "1e24813a582f833c16f5e3fd561b0098bd29e6f26535561cf92a4c63d50e5029",
+    "context_or/pipeline.py": "10857edc859153dff1a668f8ff2e415b7c05399e437724ed72b2af8cc621e83b",
+    "context_train.py": "6a8c5e6dfcf39a820c1098ae9559c0138fafbfdde5b6bad89089ac3617f386ab",
+    "detector_train.py": "8867f91a9279b0820e8e68b0213c204f280e49c58d77d89f553a829b61d66413",
+    "engineering_chain.py": "de3b3df44afcadd7af2e68d4fd175e15daadb8e1c281cf5dc2c9695ad37e29ce",
+    "engineering_gates.py": "dc099c52393b8ede970f44f38ce1ab5e5a77dc8b8836eeda589fe6e55c5e82aa",
+    "evaluate.py": "a1cfbce87665073c42c71ba6602ea4d07491fe56063685a782b07493756aa5df",
+    "extract_cache.py": "77ec874fb42c4ec81c1f62b5c796362dbbb1fdad9dc559722d6877cc7259addc",
+    "m0_selection.py": "4201ec739a76adfa071e2bb843ea4fab42e872084693312edaab1742cdee4fb6",
+    "native_adapter.py": "75133fe422c0ef633197bd5f41d8793f357fdcbbe6d714b2e518559c726752bf",
+    "plots.py": "5901d87f4c1f2e6a213916b42e046e221c8bfe25b05d52bbe1f6fe4e5966fed4",
+    "portable_predict.py": "e6b20ec9d0a761bead609a51abf26839709cca1d5dce77454a0f6d32e618c4eb",
+    "replay.py": "d2314b97956e2b72b74b0bfc3bebbec3c48c51ed50523cb3e8e729ff8019899f",
+    "report_gate.py": "b437e962624a4d309ad0051f71954dbc0f42141173f35e2e619b2a7074a45ebf",
+    "smoke_report.py": "7e0c69b47dadd4e213ac1ec40d2e889c75eb14b779a446b3737df7c1c68b327e",
+    "summary.py": "c032c00ec74aa61ea5b9e91122d674fb1114ee21c653b0afa76be6e7f0b59d04",
+    "supervise.py": "8dcfc559f2dbd8898e3babcdc747ba782957e6e88d344486b16a4c2e95e6be4f",
+    "verify_data.py": "05354d4db47bc6fa0a354eb13e23518fdf6260246d4f2270a0fc6028d01d1c3e"
+  },
+  "code_package": {
+    "files": 50,
+    "bytes": 32890880,
+    "sha256": "a88c07d6476ab0198d839b4a0e94e5975818baf02a6737919555cbbb577c0429"
+  },
+  "evidence": [
+    {
+      "path": "evidence/remote/verification/DATA_VERIFIED.json",
+      "sha256": "28df97a8b68d73eacaf8683ae57303d0776dce233fab9a09d029e24a0357a96c"
+    },
+    {
+      "path": "evidence/remote/environment/ENVIRONMENT.json",
+      "sha256": "be0081cef05c444e301e89a2d017ad5d6d589ec29a13036554251d3adb72eb7a"
+    },
+    {
+      "path": "evidence/remote/verification/ENGINEERING_BOUNDARIES.json",
+      "sha256": "3d3a46ad0eb0d0250ed10e62957960a77efbfe67ceecfd75ffec4f425e5aadb5"
+    },
+    {
+      "path": "evidence/remote/verification/CONTEXT_RECOVERY.json",
+      "sha256": "4c2eca462d3e3590fb28baf89652c988e622c9a3b5b01a427bcaf89e1d9795b2"
+    },
+    {
+      "path": "evidence/remote/verification/REPORT_CONTRACT_GATE.json",
+      "sha256": "2ae3dbc157c8bae85621e33a8ab69fc3faeb67e67c9a203b59f8135268a1b510"
+    },
+    {
+      "path": "evidence/remote/verification/ARCHIVE_ENGINEERING_GATE.json",
+      "sha256": "8a1ab0b89a7197a6eefe09b5c4e31734be10abed6f273d33d6c64c9aeed7df7a"
+    },
+    {
+      "path": "evidence/remote/verification/FINAL_ENGINEERING_CHAIN.json",
+      "sha256": "69a16cf45fc6e3a34712408f556a1b9a5d40c52a0320259654f39ec3dc3e3efe"
+    },
+    {
+      "path": "verification/LOCAL_ARCHIVE_ENGINEERING_GATE.json",
+      "sha256": "a530b40fac77110b42b4b332e5b299ceffbc8f23a1de4719b922c6f5db4cfce1"
+    },
+    {
+      "path": "verification/PLOT_VISUAL_QA.json",
+      "sha256": "74993864d90c7cf8383ab68c4a212022b94525b1504c9044cc70c6a869f7a199"
+    },
+    {
+      "path": "monitor/wake_self_test_acceptance.json",
+      "sha256": "8194649d62c5204100e42ac78a309577afe07d1b2b74ae6055896056ec8283c1"
+    },
+    {
+      "path": "evidence/remote/runs/detector_smoke_03/verification/SMOKE_FULL_VAL_REPLAY.json",
+      "sha256": "f0326c2759bb45d55e208568d89915f5c964e78600a5c011922f02874a461f0c"
+    },
+    {
+      "path": "evidence/remote/runs/detector_smoke_03/verification/NATIVE_HOOK_FULL_VAL.json",
+      "sha256": "d62722fce49e1b0ead848174ee227b28e20a0f3ab74500f569ef2cd838531ef5"
+    },
+    {
+      "path": "evidence/remote/runs/detector_smoke_03/TRAIN_COMPLETE.json",
+      "sha256": "d429781575ee69f97f1a86001bf0ae67ed3aabe0ef1d84472ee3a1233ca0ca68"
+    },
+    {
+      "path": "evidence/remote/runs/detector_smoke_03/INVOCATION.json",
+      "sha256": "b85648dbf272f5fa72f0630528b8a88ebe10ed39fc60fdb2dcfcbed5dbe78606"
+    },
+    {
+      "path": "evidence/remote/runs/detector_smoke_03/m0_selection/FROZEN_M0.json",
+      "sha256": "e91e46407be9fac23a104708fce4bf5de40a96d9c84bedef02ed434f0232639e"
+    },
+    {
+      "path": "evidence/remote/runs/detector_smoke_03/train_val_cache_final.identity.json",
+      "sha256": "54b3523aa3396efca7ff76d8ef072e24ec40e4fcc48eaf2e3ec3c11253a47e46"
+    },
+    {
+      "path": "proposal/USER_APPROVAL_v1.2.json",
+      "sha256": "47fdcb622d24fffa2b5a965227068bbb3e48d5993c3620b4ab60edd397bce958"
+    },
+    {
+      "path": "proposal/OUTPUT_CONTRACT.json",
+      "sha256": "0a02b20037c6ad4c41f4f12b090c47b38af18c4a919d0db3f1677c54b5671cd6"
+    },
+    {
+      "path": "evidence/remote/verification/CODE_MANIFEST.json",
+      "sha256": "d956efffc5ad76977dad509d039a501a0468a7a797432bd400061cbc2159a05d"
+    },
+    {
+      "path": "evidence/job_status/engineering_final_chain/20261011T071641.json",
+      "sha256": "a30847a5aa8559d6cd6ab6b0a051ddca25d9509b820924a89cc11c8f59799c0a"
+    }
+  ],
+  "monitor": {
+    "status": "PASS",
+    "agent": "/root/yolo11s_monitor",
+    "automation_id": "yolo11s",
+    "normal_interval_hours": 3,
+    "poll_interval_minutes": 20,
+    "wake_receipt_sha256": "8194649d62c5204100e42ac78a309577afe07d1b2b74ae6055896056ec8283c1"
+  },
+  "disk": {
+    "free_bytes": 40956514304,
+    "required_300_candidates_plus_10GiB": 27878420140
+  },
+  "formal_pending": {
+    "detector_seeds": 3,
+    "context_seeds": 3,
+    "evaluation_split_groups": 9,
+    "prediction_rows": 8517,
+    "local_and_remote_deliveries": 2
+  },
+  "limitations": [
+    "Engineering training used two detector epochs under the official 100-epoch schedule and three Context epochs.",
+    "Native detector resume restores saved FP16 state; it is not bitwise continuation of unsaved live FP32 state. Formal auto-resume is disabled.",
+    "Final 100-epoch selection, held-out evaluation, per-seed full archives and three-seed aggregate acceptance remain pending."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "model": "YOLO26s",
+  "detector_seed": 0,
+  "head_seed": 0,
+  "round": "R1",
+  "arm": "G3",
+  "input_dim": 512,
+  "hidden_dim": 128,
+  "dropout": 0.2,
+  "alpha_initial": 0.0,
+  "parameters": 66050,
+  "epochs": 100,
+  "batch": 64,
+  "microbatch": 64,
+  "lr": 0.0003,
+  "max_updates": 4700,
+  "weight_decay": 0.0001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "amsgrad": false,
+  "foreach": false,
+  "fused": false,
+  "amp": false,
+  "tf32": false,
+  "deterministic": true,
+  "workers": 0,
+  "val_batch": 1,
+  "optimizer": "AdamW",
+  "loss": "binary_cross_entropy_with_logits_mean"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "R2/P5-I/S1/d0/h0",
+  "stage": "train",
+  "round": "R2",
+  "arm": "P5-I",
+  "candidate": "S1",
+  "detector_seed": 0,
+  "head_seed": 0,
+  "lr": 0.001,
+  "optimization": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 0.001,
+    "amsgrad": false,
+    "foreach": false,
+    "maximize": false,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 1e-07,
+    "scheduler": "multistep",
+    "milestones": [
+      40,
+      80
+    ],
+    "gamma": 0.1
+  },
+  "epochs": 100,
+  "batch": 64,
+  "microbatch": 8,
+  "max_updates": 4700,
+  "updates_kind": "exact",
+  "task_id": "R2/P5-I/S1/d0/h0",
+  "model": "YOLO11s"
+}

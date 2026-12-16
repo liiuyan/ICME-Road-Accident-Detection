@@ -1,0 +1,29 @@
+{
+  "model": "YOLO12s",
+  "round": "R1",
+  "arm": "G3",
+  "detector_seed": 0,
+  "head_seed": 0,
+  "input_dim": 512,
+  "epochs": 100,
+  "batch": 64,
+  "microbatch": 64,
+  "lr": 0.0003,
+  "max_updates": 4700,
+  "weight_decay": 0.0001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "amsgrad": false,
+  "fused": false,
+  "foreach": false,
+  "fp32": true,
+  "source_seed_audits": {
+    "train": "f9b54a73830eeb0f77624ce05d94ccdd24e06d3ac18f5e78bd9ca22202359287",
+    "val": "d7eda97f64055ad6cc92e4970bea4279a0e1929253e536a338efee5c3dc3729e"
+  },
+  "runner_sha256": "f056a1dae91279191f90e8a13a278408e9656df9b6ce9ec7ec53a96f7f5c3544",
+  "adapter_sha256": "bd939cbae23fc9a17c009020edcf89dea9583e6162cab44abc7643edf080b6b7"
+}

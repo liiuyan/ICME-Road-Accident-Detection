@@ -1,0 +1,65 @@
+{
+  "TP": 210,
+  "TN": 408,
+  "FP": 16,
+  "FN": 2,
+  "Precision": 0.9292035398230089,
+  "Recall": 0.9905660377358491,
+  "F1": 0.958904109589041,
+  "threshold": 0.0120086669921875,
+  "threshold_hex": "0x1.8980000000000p-7",
+  "threshold_candidates": 224,
+  "model": "YOLO26s",
+  "seed": 1,
+  "source_commit": "590427b052171d75dadd813d5f2a9d49a94dfa9d",
+  "public_rules": "2026-09-18-v4",
+  "protocol_sha256": "58d0a3b034bfc4bfd9d2aa8be5f0f77577c349c61e5e93d6e85f6ddaa05c05c4",
+  "epoch": 80,
+  "validation_sequence": 80,
+  "stage": "main",
+  "ema": true,
+  "ema_updates": 3790,
+  "snapshot_tensor_precision": "float32",
+  "inference_precision": "float32 weights, fp16 inputs and CUDA fp16 autocast",
+  "candidate_floor": 0.001,
+  "nms": null,
+  "branch": "one-to-many + NMS",
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "val_batch": 64,
+  "imgsz": 640,
+  "rect": true,
+  "pad": 0.5,
+  "fused": false,
+  "channels_last": true,
+  "same_epoch_box_metrics": {
+    "metrics/precision(B)": 0.68916,
+    "metrics/recall(B)": 0.66222,
+    "metrics/mAP50(B)": 0.67698,
+    "metrics/mAP50-95(B)": 0.41975,
+    "val/box_loss": 0.96459,
+    "val/cls_loss": 1.04604,
+    "val/l1_loss": 0.01949
+  },
+  "fitness": 0.41975,
+  "images": 636,
+  "inference_shapes": [
+    [
+      3,
+      384,
+      672
+    ],
+    [
+      3,
+      512,
+      672
+    ],
+    [
+      3,
+      672,
+      672
+    ]
+  ],
+  "checkpoint_sha256": "79511d9e317adb37f72ff2599c0287aa538d34390e8501d71bebbe67664e7c72",
+  "tensor_sha256": "716f1b6b76a91ee451dd365fd68e253651222c9f4c842fc792f7d87cb0f188e7"
+}

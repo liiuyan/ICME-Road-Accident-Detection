@@ -1,0 +1,15 @@
+{
+  "id": "R1/G3/d1/h1",
+  "stage": "train",
+  "round": "R1",
+  "arm": "G3",
+  "detector_seed": 1,
+  "head_seed": 1,
+  "epochs": 100,
+  "lr": 0.0003,
+  "batch": 64,
+  "microbatch": 64,
+  "max_updates": 4700,
+  "task_id": "R1/G3/d1/h1",
+  "model": "YOLO11s"
+}

@@ -1,0 +1,13 @@
+seed,split,no_box_positive,no_box_negative,single_pooling_source
+0,train,0,1711,retrained
+0,val,0,350,retrained
+0,test,1,357,retrained
+0,final_test,33,819,retrained
+1,train,0,876,retrained
+1,val,0,217,retrained
+1,test,0,222,retrained
+1,final_test,9,456,retrained
+2,train,0,1583,retrained
+2,val,0,329,retrained
+2,test,0,343,retrained
+2,final_test,30,779,retrained

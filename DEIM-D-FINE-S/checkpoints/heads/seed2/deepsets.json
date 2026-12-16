@@ -1,0 +1,17 @@
+{
+  "epoch": 15,
+  "threshold": 0.4604194164276123,
+  "threshold_hex": "0x1.d778300000000p-2",
+  "metrics": {
+    "n": 636,
+    "TP": 212,
+    "TN": 406,
+    "FP": 18,
+    "FN": 0,
+    "Precision": 0.9217391304347826,
+    "Recall": 1.0,
+    "F1": 0.9592760180995475
+  },
+  "selected_sha256": "e982e68d30600bdf319c9591e6ac6454a56f7669e51ab9b1126d2a29953d3a86",
+  "detector_sha256": "71acf6866f80745bc027f5390dcf5a794e9a335afbe0ca022c535a0232ae3d35"
+}

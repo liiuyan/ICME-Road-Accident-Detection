@@ -1,0 +1,32 @@
+{
+  "d0": {
+    "FP_budget": 24,
+    "baseline_threshold": 0.4358086585998535,
+    "chosen_threshold": 0.28987565636634827,
+    "chosen_threshold_hex": "0x1.28d52a0000000p-2",
+    "actual_FP": 23,
+    "baseline_min_FN": 59,
+    "Ours_FN": 39,
+    "baseline_min_FN_minus_Ours_FN": 20
+  },
+  "d1": {
+    "FP_budget": 20,
+    "baseline_threshold": 0.34831538796424866,
+    "chosen_threshold": 0.1771322339773178,
+    "chosen_threshold_hex": "0x1.6ac44e0000000p-3",
+    "actual_FP": 20,
+    "baseline_min_FN": 35,
+    "Ours_FN": 30,
+    "baseline_min_FN_minus_Ours_FN": 5
+  },
+  "d2": {
+    "FP_budget": 29,
+    "baseline_threshold": 0.4129476249217987,
+    "chosen_threshold": 0.2919900417327881,
+    "chosen_threshold_hex": "0x1.2aff700000000p-2",
+    "actual_FP": 29,
+    "baseline_min_FN": 40,
+    "Ours_FN": 38,
+    "baseline_min_FN_minus_Ours_FN": 2
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "R2/P4-I/S1/d0/h0",
+  "stage": "train",
+  "conditional": false,
+  "round": "R2",
+  "arm": "P4-I",
+  "candidate": "S1",
+  "detector_seed": 0,
+  "head_seed": 0,
+  "lr": 0.0001,
+  "optimization": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "amsgrad": false,
+    "foreach": false,
+    "maximize": false,
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler": "onecycle",
+    "decay_grouping": "author_ndim1_or_bias",
+    "pct_start": 0.2,
+    "anneal_strategy": "cos",
+    "div_factor": 25.0,
+    "final_div_factor": 10000.0,
+    "cycle_momentum": true,
+    "base_momentum": 0.85,
+    "max_momentum": 0.95,
+    "three_phase": false
+  },
+  "epochs": 100,
+  "batch": 64,
+  "microbatch": 8,
+  "max_updates": 4700,
+  "updates_kind": "exact",
+  "reuse_allowed": false,
+  "task_id": "R2/P4-I/S1/d0/h0",
+  "model": "D-FINE-S"
+}

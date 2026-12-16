@@ -1,0 +1,37 @@
+{
+  "__include__": [
+    "dfine/custom/objects365/dfine_hgnetv2_s_obj2custom.yml"
+  ],
+  "num_classes": 1,
+  "remap_mscoco_category": false,
+  "use_amp": true,
+  "use_ema": true,
+  "seed": 1,
+  "device": "cuda",
+  "print_freq": 10,
+  "output_dir": "outputs",
+  "image_manifest": "dfine/difficult_manifest.json",
+  "experiment_identity": {
+    "run_id": "dfine_s_seed1_20260919T120109Z",
+    "model": "D-FINE-S",
+    "seed": 1,
+    "protocol_sha256": "757fb0f867dd3c25c0ca967b5fb4142ca5080201e70b228e1bbe35e7db0174d8",
+    "public_rules": "2026-09-18-v4"
+  },
+  "train_dataloader": {
+    "total_batch_size": 32,
+    "num_workers": 4,
+    "dataset": {
+      "img_folder": "difficult_v2",
+      "ann_file": "dfine/train.json"
+    }
+  },
+  "val_dataloader": {
+    "total_batch_size": 16,
+    "num_workers": 4,
+    "dataset": {
+      "img_folder": "difficult_v2",
+      "ann_file": "dfine/val.json"
+    }
+  }
+}

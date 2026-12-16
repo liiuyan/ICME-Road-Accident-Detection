@@ -1,0 +1,30 @@
+{
+  "AIM": {
+    "license_url": "https://github.com/apple/ml-aim/blob/a018ae3208ef3289cae9aa024947e0bb3b71d3ff/LICENSE",
+    "sha256": "00ea3ecd045fbcbec412258f34d77b06c1df5aa64954e7bbf726842654fb4d5e"
+  },
+  "DSMIL": {
+    "license_url": "https://github.com/binli123/dsmil-wsi/blob/80465ed534ac49b5e550833da56c27936f0b9440/LICENSE",
+    "sha256": "b3004108fc0fdca417a70395a1a5a77f362a80952c15113ef5f6d835d71358bb"
+  },
+  "ML-Decoder": {
+    "license_url": "https://github.com/Alibaba-MIIL/ML_Decoder/blob/8a9e984f671c9c30c98d2c45dfcaf4383381c254/LICENSE",
+    "sha256": "92e235263705f4dce16edf41b0ed9f22288e380e6f78b04a03b3a7c8e73dff39"
+  },
+  "CSRA": {
+    "license_url": "https://github.com/Kevinz-code/CSRA/blob/c8480d12742459809179eb0fc4ee0a88b6b98bfa/LICENSE",
+    "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+  },
+  "SWL": {
+    "license_url": "https://github.com/LourencoVazPato/seeing-without-looking/blob/dc2e32d57cbd76d080fe1f127c25f81e916e1699/LICENSE",
+    "sha256": "7cf55fd72c97291854eee1421280515cd186bc81a459406765f527b3a32b9eda"
+  },
+  "WILDCAT": {
+    "license_url": "https://github.com/durandtibo/wildcat.pytorch/blob/c7d355049a8fe34e98f49d1ff4ae91c996bd3825/LICENSE",
+    "sha256": "a80f816621031793d04cb2ff979a5e8f33d7a0380a016261e4bd22a30cf8b782"
+  },
+  "DetRefiner": {
+    "license_url": "https://github.com/hitachi-rd-cv/detrefiner/blob/8c29b660dd87033e036938cd4faaf27421e01997/LICENSE",
+    "sha256": "e47a7536379ae5d39d578cd77867dbf6c29d72d082308b80c4f03e943265eda2"
+  }
+}

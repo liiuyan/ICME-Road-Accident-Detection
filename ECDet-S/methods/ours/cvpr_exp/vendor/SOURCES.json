@@ -1,0 +1,25 @@
+{
+  "ml_decoder": {
+    "source": "Alibaba-MIIL__ML_Decoder__src_files__ml_decoder__ml_decoder.py.txt",
+    "sha256": "59fbf54f027c1ef07e4943d1cb7d9ba6d11a5710018ab05fb7b34270cf1f83f7"
+  },
+  "csra": {
+    "source": "Kevinz-code__CSRA__pipeline__csra.py.txt",
+    "sha256": "6c73b0165da1620777ce5e539e88c647f3b6a7833344a3fe2195ce25c10cb80e"
+  },
+  "swl": {
+    "source": "LourencoVazPato__seeing-without-looking__model.py.txt",
+    "sha256": "5659313a9034351b7d1681a2bb1f29696ec8eeb3ceb04527682697387a3c4ec8"
+  },
+  "detrefiner": {
+    "source": "hitachi-rd-cv__detrefiner__train_detrefiner.py.txt",
+    "source_sha256": "517eb9139517ed6239eb41c91d468d2989c42166a1af188683f591cb988fd22c",
+    "extracted_definitions": [
+      "get_2d_sincos_pos_embed",
+      "get_2d_sincos_pos_embed_from_grid",
+      "get_1d_sincos_pos_embed",
+      "DetRefiner",
+      "get_ap_for_cat"
+    ]
+  }
+}

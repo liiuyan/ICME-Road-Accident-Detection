@@ -1,0 +1,11 @@
+{
+  "model": "DEIM-D-FINE-S",
+  "seed": 2,
+  "ema": true,
+  "n": 636,
+  "threshold": 0.39469248056411743,
+  "threshold_hex": "0x1.942a440000000p-2",
+  "checkpoint_sha256": "71acf6866f80745bc027f5390dcf5a794e9a335afbe0ca022c535a0232ae3d35",
+  "validation_sequence": 69,
+  "actual_epoch": 68
+}

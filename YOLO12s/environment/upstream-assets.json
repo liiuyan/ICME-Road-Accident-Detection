@@ -1,0 +1,23 @@
+[
+  {
+    "file": "yolov12s.pt",
+    "url": "https://github.com/sunsmarterjie/yolov12/releases/download/v1.0/yolov12s.pt",
+    "sha256": "e915c2c4286e3f6f8610ef106fa3f94a7b8c19b30eccede5887e22c33ef75f58",
+    "bytes": 19006455,
+    "purpose": "baseline initialization"
+  },
+  {
+    "file": "yolov12n.pt",
+    "url": "https://github.com/sunsmarterjie/yolov12/releases/download/v1.0/yolov12n.pt",
+    "sha256": "419ff3dca37d69bacc93a50fa0c186a1c6f9fe62fae0f108b0872829689e9ca6",
+    "bytes": 5595063,
+    "purpose": "AMP self-check only"
+  },
+  {
+    "file": "flash_attn-2.7.3+cu11torch2.2cxx11abiFALSE-cp311-cp311-linux_x86_64.whl",
+    "url": "https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.3/flash_attn-2.7.3+cu11torch2.2cxx11abiFALSE-cp311-cp311-linux_x86_64.whl",
+    "sha256": "9f28de4a263312786c4bc0444ecdf8397c24e46100fa24a9b92b036a62d1940d",
+    "bytes": 193082618,
+    "purpose": "author attention backend"
+  }
+]
